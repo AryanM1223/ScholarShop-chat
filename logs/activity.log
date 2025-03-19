@@ -65,3 +65,369 @@
 09-03-2025  01:49:54 - function toUpperCase() { [native code] }:Message sent in room 10-1 by user 1
 09-03-2025  01:50:02 - function toUpperCase() { [native code] }:User 7 joined room 10-1 as seller
 09-03-2025  01:50:06 - function toUpperCase() { [native code] }:Message sent in room 10-1 by user 7
+18-03-2025  15:42:08 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  15:42:08 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  15:42:12 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  15:42:13 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  15:42:17 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  15:42:17 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  16:13:10 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:13:10 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:19:11 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:19:48 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  16:19:48 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  16:20:16 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 1
+18-03-2025  16:26:34 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:26:34 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  16:26:49 - function toUpperCase() { [native code] }:Message sent in room 1-2 by user 2
+18-03-2025  16:28:00 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  16:28:00 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:28:08 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:28:15 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:28:29 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  16:28:29 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:28:32 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:28:33 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  16:28:38 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:28:51 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  16:29:10 - function toUpperCase() { [native code] }:Message sent in room 1-2 by user 2
+18-03-2025  16:29:45 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  16:29:46 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:29:48 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  16:29:52 - function toUpperCase() { [native code] }:Message sent in room 1-2 by user 2
+18-03-2025  16:30:07 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 1
+18-03-2025  16:30:21 - function toUpperCase() { [native code] }:Message sent in room 1-2 by user 2
+18-03-2025  16:30:24 - function toUpperCase() { [native code] }:Message sent in room 1-2 by user 2
+18-03-2025  16:31:36 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:31:37 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  16:36:01 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:36:11 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  16:36:25 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:38:03 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:38:11 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  16:55:03 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  17:01:52 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  17:03:40 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  17:35:31 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  17:58:51 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  18:01:56 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  18:02:03 - function toUpperCase() { [native code] }:Message sent in room 1-2 by user 2
+18-03-2025  18:02:08 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  18:02:13 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 1
+18-03-2025  18:44:34 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  18:44:34 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  18:57:15 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  18:57:15 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  18:57:23 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  19:47:54 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  20:21:52 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  20:21:52 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  20:55:39 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  20:55:40 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  21:26:06 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  21:26:06 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  21:26:51 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+18-03-2025  21:26:51 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  23:30:45 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+18-03-2025  23:30:45 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  01:17:11 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:39:32 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:39:38 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  14:41:09 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:41:09 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:41:09 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  14:41:09 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  14:46:08 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:46:08 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  14:50:03 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:50:08 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  14:50:11 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  14:51:32 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  14:51:32 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:51:37 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  14:51:37 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:51:39 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  14:51:39 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:53:31 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:53:31 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  14:53:34 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:53:34 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  14:53:35 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:53:35 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  14:53:44 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:53:44 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  14:53:49 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  14:53:54 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:53:57 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 1
+19-03-2025  14:55:54 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:55:54 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  14:56:03 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:56:03 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  14:56:05 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:56:05 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  14:56:07 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:56:07 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  14:56:09 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:56:09 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  14:56:10 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:56:10 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  14:56:12 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:56:12 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  14:56:15 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:56:15 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  14:56:17 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:56:17 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  14:57:03 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  14:57:03 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  14:57:10 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 2
+19-03-2025  14:57:17 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 1
+19-03-2025  15:10:41 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:10:45 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:10:50 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 2
+19-03-2025  15:11:04 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 1
+19-03-2025  15:22:07 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:22:07 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:23:20 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:23:20 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:23:32 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:23:32 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:23:40 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:23:40 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:23:44 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:23:44 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:23:48 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:23:48 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:23:53 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 2
+19-03-2025  15:24:01 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 1
+19-03-2025  15:24:16 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:24:16 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:24:33 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 2
+19-03-2025  15:25:09 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:25:09 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  15:25:43 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:25:43 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  15:25:46 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:25:46 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  15:25:51 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 1
+19-03-2025  15:26:13 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:26:13 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:26:15 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:26:15 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:26:19 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:26:19 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:26:48 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:26:48 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:26:50 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:26:50 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:26:57 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:26:57 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:26:58 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:26:58 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:27:04 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:27:04 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:27:42 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:27:48 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:27:54 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 2
+19-03-2025  15:27:59 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 1
+19-03-2025  15:29:17 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:29:17 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:29:35 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:29:35 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:29:41 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:29:41 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:29:47 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:29:47 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:29:50 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:29:50 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:31:05 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:31:05 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:31:06 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:31:06 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:31:09 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:31:09 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:31:11 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:31:11 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:31:12 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:31:12 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:31:18 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 2
+19-03-2025  15:31:25 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 1
+19-03-2025  15:32:09 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:32:09 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:32:12 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:32:12 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:32:14 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:32:14 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:32:20 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 2
+19-03-2025  15:32:21 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  15:32:38 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:32:38 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  15:32:43 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:32:43 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  15:32:47 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:32:47 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  15:32:48 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:32:48 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  15:32:50 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:32:50 - function toUpperCase() { [native code] }:User 2 joined room 1-2 as seller
+19-03-2025  15:32:53 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 1
+19-03-2025  15:33:05 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:33:15 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 2
+19-03-2025  15:33:18 - function toUpperCase() { [native code] }:Message sent in room 1-1 by user 1
+19-03-2025  15:33:58 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:33:58 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:34:30 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:34:30 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:34:33 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:34:33 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:35:07 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:35:07 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:35:09 - function toUpperCase() { [native code] }:User 1 joined room 1-1 as buyer
+19-03-2025  15:35:09 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:35:18 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:35:19 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  15:35:26 - function toUpperCase() { [native code] }:User 2 joined room 1-1 as seller
+19-03-2025  16:03:38 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:03:43 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:05:37 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:05:37 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:05:43 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:05:43 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:05:47 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:05:47 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:05:55 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:05:55 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:05:59 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:05:59 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:06:09 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:06:09 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:06:13 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:06:13 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:06:14 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:06:14 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:06:43 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:06:44 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:07:24 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:07:24 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:07:29 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:07:29 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:07:32 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:07:32 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:07:37 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:07:37 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:07:42 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:07:42 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:07:44 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:07:44 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:07:54 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:07:54 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:08:09 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 2
+19-03-2025  16:08:40 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 2
+19-03-2025  16:11:30 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:11:30 - function toUpperCase() { [native code] }:User 2 joined room 4-2 as seller
+19-03-2025  16:11:32 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:11:32 - function toUpperCase() { [native code] }:User 2 joined room 4-2 as seller
+19-03-2025  16:11:35 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:11:35 - function toUpperCase() { [native code] }:User 2 joined room 4-2 as seller
+19-03-2025  16:11:43 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 1
+19-03-2025  16:11:55 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:11:57 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 2
+19-03-2025  16:12:19 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 1
+19-03-2025  16:13:21 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:13:21 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:13:23 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:13:23 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:13:28 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:13:44 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:13:57 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:13:57 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:14:06 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:14:47 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 2
+19-03-2025  16:15:27 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:15:27 - function toUpperCase() { [native code] }:User 2 joined room 4-2 as seller
+19-03-2025  16:15:30 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:15:36 - function toUpperCase() { [native code] }:User 2 joined room 4-2 as seller
+19-03-2025  16:15:38 - function toUpperCase() { [native code] }:User 2 joined room 4-2 as seller
+19-03-2025  16:15:39 - function toUpperCase() { [native code] }:User 2 joined room 4-2 as seller
+19-03-2025  16:15:41 - function toUpperCase() { [native code] }:User 2 joined room 4-2 as seller
+19-03-2025  16:15:45 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:15:49 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 2
+19-03-2025  16:16:00 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 1
+19-03-2025  16:16:53 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:16:53 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:16:58 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:16:58 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:17:07 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:17:07 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:17:13 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:17:18 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:17:22 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 2
+19-03-2025  16:19:21 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:19:21 - function toUpperCase() { [native code] }:User 2 joined room 4-2 as seller
+19-03-2025  16:19:33 - function toUpperCase() { [native code] }:User 2 joined room 4-2 as seller
+19-03-2025  16:19:35 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:19:40 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:19:46 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 1
+19-03-2025  16:19:54 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 2
+19-03-2025  16:21:04 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:21:04 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:21:07 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:21:07 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:21:12 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 1
+19-03-2025  16:21:50 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:21:50 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:22:04 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:22:04 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:22:07 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:22:07 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:22:12 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 1
+19-03-2025  16:29:32 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:29:32 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:29:37 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:29:37 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:29:44 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:29:49 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:29:54 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 2
+19-03-2025  16:30:23 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:30:23 - function toUpperCase() { [native code] }:User 2 joined room 4-2 as seller
+19-03-2025  16:30:27 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:30:27 - function toUpperCase() { [native code] }:User 2 joined room 4-2 as seller
+19-03-2025  16:31:02 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:31:07 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 2
+19-03-2025  16:31:39 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:31:39 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:31:41 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:31:41 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:31:53 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 1
+19-03-2025  16:33:26 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:33:26 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:33:32 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 1
+19-03-2025  16:33:39 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 2
+19-03-2025  16:34:20 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:34:20 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:34:55 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 1
+19-03-2025  16:35:09 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 2
+19-03-2025  16:35:13 - function toUpperCase() { [native code] }:User 2 joined room 4-2 as seller
+19-03-2025  16:35:16 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:35:36 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 1
+19-03-2025  16:35:42 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:35:52 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:35:55 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 1
+19-03-2025  16:36:07 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 2
+19-03-2025  16:36:26 - function toUpperCase() { [native code] }:Message sent in room 4-1 by user 1
+19-03-2025  16:37:23 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:37:23 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:37:36 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:37:36 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  16:38:04 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  16:38:04 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  17:17:03 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  17:17:03 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  17:32:01 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  17:32:01 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  17:32:11 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  18:10:17 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  18:10:17 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  18:10:31 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  18:35:36 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer
+19-03-2025  18:35:37 - function toUpperCase() { [native code] }:User 2 joined room 4-1 as seller
+19-03-2025  18:35:48 - function toUpperCase() { [native code] }:User 1 joined room 4-1 as buyer

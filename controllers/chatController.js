@@ -3,6 +3,27 @@ const { activityLogger, errorLogger } = require("../utils/logger");
 
 module.exports = (io, socket) => {
     socket.rooms = new Set();
+
+    socket.on("fetch-rooms", async({itemId}) =>{
+        try {
+            if(!itemId) return socket.emit("error", {message: "Item ID is required to fetch rooms"});
+
+            // get all rooms for the item
+            const allRooms = Array.from(io.sockets.adapter.rooms.keys());
+            console.log("all rooms:",allRooms);
+
+            const matchingRooms = allRooms.filter(room => room.startsWith(`${itemId}-`));
+            console.log("matching rooms:",matchingRooms)
+
+            socket.emit("rooms-list",{rooms : matchingRooms});
+
+
+
+        } catch (error) {
+            console.error("Error fetching rooms:", error);
+            socket.emit("error", { message: "Failed to fetch rooms" });
+        }
+    });
     
     socket.on("join room", async ({ itemId, userType, buyerId }) => {
         try {
