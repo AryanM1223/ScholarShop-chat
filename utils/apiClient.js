@@ -1,4 +1,4 @@
-const MOCK_RESPONSES = process.env.MOCK_RESPONSES === "true";
+
 exports.apiCall = async (endpoint, method, body = {}, token) => {
   const url = `${process.env.API_ENDPOINT}${endpoint}`;
   const headers = {

@@ -17,8 +17,6 @@ module.exports = (io, socket) => {
 
             socket.emit("rooms-list",{rooms : matchingRooms});
 
-
-
         } catch (error) {
             console.error("Error fetching rooms:", error);
             socket.emit("error", { message: "Failed to fetch rooms" });
@@ -33,6 +31,7 @@ module.exports = (io, socket) => {
             
             console.log(`Attempting to join room for item ${itemId} as ${userType}`);
             console.log(`User token available: ${!!socket.user.token}`);
+            console.log(`BuyerId parameter:`, buyerId);
             
             // Get item information to verify seller and establish room
             const apiEndpoint = `/item/${itemId}`;
@@ -79,20 +78,22 @@ module.exports = (io, socket) => {
                 return socket.emit("error", { message: "You are not authorized as the seller of this item" });
             }
             
-            // SIMPLIFIED ROOM LOGIC
+            // FIXED ROOM LOGIC
             let targetRoomId;
+            let chatHistory = [];
             
             if (userType === 'buyer') {
-                // Buyers always join a room specific to them and the item
+                // Buyers always create/join a room with their own ID
                 targetRoomId = `${itemId}-${currentUserId}`;
+                console.log(`Buyer joining room: ${targetRoomId}`);
             } else if (userType === 'seller') {
-                if (buyerId && buyerId !== 'all') {
-                    // If a specific buyer ID is provided, join that buyer's room
+                if (buyerId && buyerId !== 'undefined' && buyerId !== 'null') {
+                    // Seller is joining a specific buyer's room
                     targetRoomId = `${itemId}-${buyerId}`;
+                    console.log(`Seller joining specific buyer room: ${targetRoomId}`);
                 } else {
-                    // Get most recent chat messages for this item to find a buyer
+                    // Seller needs to be directed to most recent conversation
                     try {
-                        // Try to get chat history directly
                         const chatResponse = await apiCall(
                             `/chat/recent/${itemId}`,
                             "GET", 
@@ -103,21 +104,19 @@ module.exports = (io, socket) => {
                         if (chatResponse && chatResponse.ok) {
                             const chatData = await chatResponse.json();
                             if (chatData && chatData.length > 0) {
-                                // Use most recent conversation's buyer
+                                // Find the most recent buyer who messaged
                                 const recentBuyerId = chatData[0].userId;
                                 targetRoomId = `${itemId}-${recentBuyerId}`;
                                 
-                                // Send notification that we've connected to the most recent buyer
                                 socket.emit("auto-connected", { 
                                     message: `Automatically connected to recent buyer (ID: ${recentBuyerId})`,
                                     buyerId: recentBuyerId
                                 });
                             } else {
-                                // Fallback to a waiting room if no chats
+                                // No conversations yet - use waiting room
                                 targetRoomId = `${itemId}-waiting`;
                             }
                         } else {
-                            // If API fails, fallback to waiting room
                             targetRoomId = `${itemId}-waiting`;
                         }
                     } catch (error) {
@@ -127,13 +126,44 @@ module.exports = (io, socket) => {
                 }
             }
             
+            // Get chat history for the specific room (not for waiting room) - UPDATED
+            if (!targetRoomId.endsWith('-waiting')) {
+                try {
+                    const historyResponse = await apiCall(
+                        `/chat/history/${targetRoomId}`,
+                        "GET",
+                        null,
+                        socket.user.token
+                    );
+                    
+                    if (historyResponse && historyResponse.ok) {
+                        const rawHistory = await historyResponse.json();
+                        
+                        // Format history with consistent ID parsing
+                        chatHistory = rawHistory.map(msg => ({
+                            ...msg,
+                            userId: parseInt(msg.userId),
+                            senderId: parseInt(msg.senderId || msg.userId),
+                            id: msg.id || Date.now() + Math.random()
+                        }));
+                        
+                        console.log(`Retrieved ${chatHistory.length} messages for room ${targetRoomId}`);
+                    }
+                } catch (error) {
+                    console.error("Error fetching chat history:", error);
+                    // Continue without history - don't fail the join
+                }
+            }
+            
             // Join the determined room
             socket.join(targetRoomId);
+            console.log(`Successfully joined room: ${targetRoomId}`);
             
             // Notify client they've joined successfully
             socket.emit("room-joined", { 
                 roomId: targetRoomId,
                 userType: userType,
+                messages: chatHistory, // Send formatted chat history
                 item: {
                     id: item.id,
                     title: item.title || 'Item',
@@ -187,36 +217,38 @@ module.exports = (io, socket) => {
         }
     });
 
+    // UPDATED send-message handler with consistent user ID handling
     socket.on("send-message", async ({ roomId, message }) => {
         try {
             if (!message) {
                 return socket.emit("error-message", { error: "Cannot send empty message" });
             }
-    
+
             // Extract itemId and buyerId from roomId
             const [itemId, buyerId] = roomId.split("-");
             if (!itemId || !buyerId) {
                 return socket.emit("error-message", { error: "Invalid room ID format" });
             }
-    
+
             // Skip storing messages in the waiting room
             if (buyerId === 'waiting') {
                 // Just broadcast locally without storing
                 io.to(roomId).emit("receive-message", {
-                    userId: socket.user.id,
-                    senderId: socket.user.id,
+                    userId: parseInt(socket.user.id), // Ensure it's a number
+                    senderId: parseInt(socket.user.id), // Ensure it's a number
                     message: message,
-                    timestamp: new Date().toISOString()
+                    timestamp: new Date().toISOString(),
+                    roomId: roomId
                 });
                 return;
             }
-    
+
             const messagePayload = {
                 roomId: roomId,
                 message: message,
-                senderId: socket.user.id
+                senderId: parseInt(socket.user.id) // Ensure it's a number
             };
-    
+
             // Call backend to store the message
             const storeResponse = await apiCall(
                 `/chat/store-message`,
@@ -224,25 +256,33 @@ module.exports = (io, socket) => {
                 messagePayload,
                 socket.user.token
             );
-    
+
             if (!storeResponse || !storeResponse.ok) {
+                console.error("Failed to store message:", storeResponse?.statusText);
                 return socket.emit("error-message", { error: "Failed to store message" });
             }
-    
+
             const messageData = await storeResponse.json();
-    
-            // Broadcast to the room including sender
-            io.to(roomId).emit("receive-message", {
-                userId: socket.user.id,
-                senderId: socket.user.id, // For clarity in client
+            console.log("Message stored successfully:", messageData);
+
+            // Broadcast to the room including sender with consistent data
+            const broadcastData = {
+                userId: parseInt(socket.user.id),
+                senderId: parseInt(socket.user.id), 
                 message: message,
                 timestamp: new Date().toISOString(),
+                roomId: roomId,
+                id: messageData.id || Date.now(), // Ensure we have an ID
                 ...messageData
-            });
-    
+            };
+
+            console.log("Broadcasting message:", broadcastData);
+            io.to(roomId).emit("receive-message", broadcastData);
+
             activityLogger.info(`Message sent in room ${roomId} by user ${socket.user.id}`);
-    
+
         } catch (error) {
+            console.error("Error in send-message:", error);
             errorLogger.error("Error in send-message:", error);
             socket.emit("error-message", { error: "Failed to send message" });
         }
