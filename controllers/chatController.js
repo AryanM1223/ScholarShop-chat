@@ -103,9 +103,12 @@ module.exports = (io, socket) => {
                         
                         if (chatResponse && chatResponse.ok) {
                             const chatData = await chatResponse.json();
-                            if (chatData && chatData.length > 0) {
-                                // Find the most recent buyer who messaged
-                                const recentBuyerId = chatData[0].userId;
+                            // Backend returns oldest first; find the most recent message from a buyer
+                            const lastBuyerMsg = Array.isArray(chatData)
+                                ? [...chatData].reverse().find(c => parseInt(c.userId) !== parseInt(sellerId))
+                                : null;
+                            if (lastBuyerMsg) {
+                                const recentBuyerId = parseInt(lastBuyerMsg.userId);
                                 targetRoomId = `${itemId}-${recentBuyerId}`;
                                 
                                 socket.emit("auto-connected", { 
