@@ -4,11 +4,19 @@ const socket = require("socket.io");
 const socketAuth = require("./middleware/socketAuth");
 const chatController = require("./controllers/chatController");
 
-const server = http.createServer();
+const server = http.createServer((req, res) => {
+  // Health check endpoint for Render
+  if (req.url === "/health") {
+    res.writeHead(200, { "Content-Type": "application/json" });
+    return res.end('{"status":"ok"}');
+  }
+  res.writeHead(404);
+  res.end();
+});
 
 const io = require("socket.io")(server,{
     cors:{
-        origin:"*",
+        origin: process.env.CORS_URL ? process.env.CORS_URL.split(",").map(s => s.trim()) : "*",
     }
 });
 
